@@ -4,7 +4,7 @@ import ContactHero from "../components/Contact Us/ContactHero.jsx"
 
 export default function Contact() {
   return (
-    <main className="pt-20 lg:pt-24">
+    <main className="">
       <ContactHero/>
       <ContactUs/>
       <ContactSection/>
