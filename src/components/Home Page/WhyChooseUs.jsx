@@ -39,8 +39,7 @@ export default function WhyChooseUs() {
             Promises you can <em className="text-[#b96368]">check</em>
           </h2>
           <p className="mt-3 max-w-sm text-sm leading-relaxed text-slate-500">
-            We are new, so we earn trust by being open about cost, progress and
-            timing.
+            At Tamerron Construction, we manage every stage of the construction journey with professionalism, precision, and dedication.
           </p>
 
           <Link
