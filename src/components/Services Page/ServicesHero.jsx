@@ -11,9 +11,8 @@ export default function ServicesHero() {
           One team, from <em className="text-[#e2a9ad]">drawing</em> to doorstep
         </h1>
 
-        <p className="animate-fade-up mt-5 max-w-xl text-base leading-relaxed text-white/55 [animation-delay:400ms] md:text-lg">
-          Design, structure, cooling, renovation and complete buildings under
-          one roof.
+        <p className="animate-fade-up mt-5 max-w-2xl text-base leading-relaxed text-white/55 [animation-delay:400ms] md:text-md">
+          We provide comprehensive construction services, including architectural planning and drawings, building design and 3D visualization, complete construction solutions, and residential and commercial projects. Our services also cover project management and supervision, interior and exterior finishing, turnkey project execution, and final inspection to ensure quality and seamless project handover.
         </p>
       </div>
     </header>

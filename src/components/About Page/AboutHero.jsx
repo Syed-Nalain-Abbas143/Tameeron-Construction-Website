@@ -7,12 +7,17 @@ export default function AboutHero() {
           About us
         </p>
 
-        <h1 className="animate-fade-up mt-6 font-serif text-[clamp(2rem,8vw,3.5rem)] font-normal leading-[1.08] tracking-tight text-[#f7f3ee] [animation-delay:200ms]">
-          Building it right, from the  <em className="text-[#e2a9ad]">start</em>
+        <h1 className="animate-fade-up mt-6 font-serif text-[clamp(1.5rem,6vw,3rem)] font-normal leading-[1.35] lg:leading-[1.18] tracking-tight text-[#f7f3ee] [animation-delay:200ms]">
+          Building Your Vision,
+          <br /> From Concept to <br />
+          <em className="text-[#e2a9ad]">Completion.</em>
         </h1>
 
-        <p className="animate-fade-up mt-5 max-w-xl text-base leading-relaxed text-white/55 [animation-delay:400ms] md:text-lg">
-          TAMEERON is a new construction company for homes and commercial spaces. Talk to us about what you want to build, and we'll plan it with you step by step.
+        <p className="animate-fade-up mt-5 max-w-xl text-base leading-relaxed text-white/55 [animation-delay:400ms] md:text-md">
+          We are a full-service construction company with 29 years interest
+          atonal experience providing complete project solutions, from initial
+          planning and architectural drawings to innovative designs,
+          construction, finishing, and final project handover.
         </p>
       </div>
     </header>

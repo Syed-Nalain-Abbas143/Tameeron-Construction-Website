@@ -47,7 +47,7 @@ export default function Commitments() {
                 className={`h-56 w-full object-cover md:h-full md:min-h-80 ${i % 2 ? "md:order-2" : ""}`}
               />
               <div className="flex flex-col justify-center bg-white px-6 py-8 lg:px-12">
-                <h2 className="font-serif text-3xl font-semibold  text-[#151d30]">
+                <h2 className="font-serif text-3xl font-normal  text-[#151d30]">
                   {title}
                 </h2>
                 <p className="mt-4 text-sm leading-7 text-slate-600">{text}</p>

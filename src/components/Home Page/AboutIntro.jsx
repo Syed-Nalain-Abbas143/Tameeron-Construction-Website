@@ -21,7 +21,7 @@ export default function AboutIntro() {
           </h2>
 
           <div className="mt-4 max-w-md space-y-3 text-sm leading-relaxed text-slate-500">
-            <p>TAMEERON is a new construction company, building homes and commercial spaces with care from the first drawing to handover.</p>
+            <p>Whether it's a residential, commercial, or large-scale development project, we bring together thoughtful design, quality workmanship, reliable project management, and attention to detail to deliver results that stand the test of time.</p>
             <p>We promise clear pricing, honest advice and regular updates, so you always know how your project is going.</p>
           </div>
 

@@ -3,10 +3,40 @@ import { ArrowUpRight, Check } from "lucide-react";
 
 const services = [
   [
-    "Drawing & designing",
+    "Architecural Planning and Drawings",
     "/drawing.webp",
     "Plans that turn your idea into clear drawings before building starts.",
     ["Floor plans", "3D views", "Working drawings"],
+  ],
+  [
+    "Building Design & 3D Visualization",
+    "/commercial.jpg",
+    "Practical spaces for shops, offices and businesses.",
+    ["Shops and plazas", "Offices", "Mixed use"],
+  ],
+  [
+    "Project Management & Supervision",
+    "/project management.jpg",
+    "Expert planning and supervision to ensure every construction project runs smoothly and efficiently.",
+    ["Construction Projects", "On-Site Supervision", "Quality Control"],
+  ],
+  [
+    "Interior & Exterior Finishing",
+    "/interior.jpg",
+    "Transforming spaces with quality finishes that combine beauty, durability, and functionality.",
+    ["Interior Design & Finishing", "Exterior Finishing", "Paint & Decorative Work"],
+  ],
+   [
+    "Turnkey Project Execution",
+    "/turnkey.jpg",
+    "Complete construction solutions from initial planning to final completion, all under one roof.",
+    ["Complete Construction", "Material & Labor Management", "Ready-to-Use Projects"],
+  ],
+  [
+    "Villas & houses",
+    "/villas.webp",
+    "Comfortable homes built around the way your family lives.",
+    ["New houses", "Villas", "Finishing"],
   ],
   [
     "Grey structure",
@@ -21,22 +51,10 @@ const services = [
     ["Cooling and heating", "Ducting", "Ventilation"],
   ],
   [
-    "Renovation & reconstruction",
+    "Renovation & Reconstruction",
     "/rennovation.jpg",
     "Give an old property new life, or rebuild what no longer works.",
     ["Remodelling", "Repairs", "Rebuilding"],
-  ],
-  [
-    "Commercial buildings",
-    "/commercial.jpg",
-    "Practical spaces for shops, offices and businesses.",
-    ["Shops and plazas", "Offices", "Mixed use"],
-  ],
-  [
-    "Villas & houses",
-    "/villas.webp",
-    "Comfortable homes built around the way your family lives.",
-    ["New houses", "Villas", "Finishing"],
   ],
 ];
 
