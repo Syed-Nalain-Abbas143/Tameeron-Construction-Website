@@ -1,0 +1,35 @@
+@import 'tailwindcss';
+
+.links{
+    font-family: "Montserrat Variable", sans-serif;
+}
+
+.hero{
+     --font-serif: "Playfair Display Variable", serif;
+}
+
+/* Hero: text drops from top to bottom */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(-60px);
+  }
+}
+
+/* Hero: image slowly zooms out */
+@keyframes zoom-in-fade {
+  from {
+    opacity: 0;
+    transform: scale(1.12);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .animate-fade-up {
+    animation: fade-up 0.8s ease-out both;
+  }
+
+  .animate-hero-image {
+    animation: zoom-in-fade 1.6s ease-out both;
+  }
+}

@@ -1,0 +1,17 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+dist-ssr
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local settings and logs
+*.local
+*.log
+.wrangler
+.DS_Store
