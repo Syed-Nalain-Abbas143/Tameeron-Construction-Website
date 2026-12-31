@@ -61,8 +61,8 @@ export default function ServicesList() {
           {services.map(([title, image, text, points], i) => (
             <article
               key={title}
-              style={{ "--top": `calc(5.5rem + ${i * 8}px)` }}
-              className={`grid overflow-hidden rounded-3xl border border-black/10 shadow-xl [@media(min-height:640px)]:sticky [@media(min-height:640px)]:top-(--top) md:min-h-104 md:grid-cols-2 lg:[--offset:1.5rem] ${themes[i % 3]}`}
+              style={{ top: `calc(5.5rem + ${i * 8}px)` }}
+              className={`sticky grid overflow-hidden rounded-3xl border border-black/10 shadow-xl md:min-h-104 md:grid-cols-2 ${themes[i % 3]}`}
             >
               <img
                 src={image}
