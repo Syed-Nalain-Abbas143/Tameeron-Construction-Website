@@ -4,7 +4,7 @@ import { ArrowUpRight } from "lucide-react";
 
 const links = [
   { label: "Home", to: "/" },
-  { label: "About", to: "/about" },
+  { label: "About Us", to: "/about" },
   { label: "Services", to: "/services" },
   { label: "Contact", to: "/contact" },
 ];
