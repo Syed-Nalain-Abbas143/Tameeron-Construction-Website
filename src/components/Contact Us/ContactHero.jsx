@@ -8,7 +8,8 @@ export default function ContactHero() {
         </p>
 
         <h1 className="animate-fade-up mt-6 font-serif text-[clamp(2rem,8vw,3.25rem)] font-normal leading-[1.08] tracking-tight text-[#f7f3ee] [animation-delay:200ms]">
-          Let's talk about your <em className="text-[#e2a9ad]">project</em>
+          Your dream build starts with a
+          <em className="text-[#e2a9ad]">conversation</em>
         </h1>
 
         <p className="animate-fade-up mt-5 max-w-xl text-base leading-relaxed text-white/55 [animation-delay:400ms] md:text-lg">
